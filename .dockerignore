@@ -1,0 +1,11 @@
+.git
+.gitignore
+*.md
+.dockerignore
+render.yaml
+.idea
+.vscode
+Thumbs.db
+.DS_Store
+.env
+.env.*
